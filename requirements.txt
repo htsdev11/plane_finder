@@ -1,16 +1,20 @@
+
+# Python 3.10 compatible
+
 # Django / API
-asgiref==3.13.0
-Django==6.1.3
+asgiref==3.12.1
+Django>=5.2,<5.3
 djangorestframework==3.18.3
 psycopg2-binary==2.9.13
 sqlparse==0.6.1
 
-# Scrapers (scrapers/) — HTTP sources
+# Scrapers — HTTP sources
 aiohttp==3.14.5
 blackboxprotobuf==1.0.1
 httpx[http2]==0.28.1
 
-# Scrapers — Cloudflare-protected sources, need Google Chrome on PATH.
-# The Turnstile click also needs system tkinter:
-#   sudo apt-get install python3-tk python3-dev
+# Browser-based scrapers
 seleniumbase>=4.30
+
+# Production ASGI server
+uvicorn[standard]==0.54.0
