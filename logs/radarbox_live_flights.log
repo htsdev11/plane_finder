@@ -1,0 +1,89 @@
+==================================================
+[STARTED] radarbox_live_flights
+Date: 2026-12-13 22:32:01
+Default headless: true
+Timeout: 120s
+==================================================
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "/home/tayyab-saeed/PycharmProjects/plan_tracker/scrapers/radarbox_live_flights.py", line 90, in <module>
+    write_output(asyncio.run(scrape(**flt)), args.output)
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/asyncio/runners.py", line 194, in run
+    return runner.run(main)
+           ^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/asyncio/runners.py", line 118, in run
+    return self._loop.run_until_complete(task)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/asyncio/base_events.py", line 687, in run_until_complete
+    return future.result()
+           ^^^^^^^^^^^^^^^
+  File "/home/tayyab-saeed/PycharmProjects/plan_tracker/scrapers/radarbox_live_flights.py", line 62, in scrape
+    raise ScraperError(f"upstream returned HTTP {resp.status}")
+scrapers._common.ScraperError: upstream returned HTTP 401
+[FAILED] radarbox_live_flights returned exit code 1
+Duration: 1 seconds
+Failed at: 2026-12-13 22:32:02
+==================================================
+==================================================
+[STARTED] radarbox_live_flights
+Date: 2026-12-13 22:32:08
+Default headless: true
+Timeout: 120s
+==================================================
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "/home/tayyab-saeed/PycharmProjects/plan_tracker/scrapers/radarbox_live_flights.py", line 90, in <module>
+    write_output(asyncio.run(scrape(**flt)), args.output)
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/asyncio/runners.py", line 194, in run
+    return runner.run(main)
+           ^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/asyncio/runners.py", line 118, in run
+    return self._loop.run_until_complete(task)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/asyncio/base_events.py", line 687, in run_until_complete
+    return future.result()
+           ^^^^^^^^^^^^^^^
+  File "/home/tayyab-saeed/PycharmProjects/plan_tracker/scrapers/radarbox_live_flights.py", line 62, in scrape
+    raise ScraperError(f"upstream returned HTTP {resp.status}")
+scrapers._common.ScraperError: upstream returned HTTP 401
+[FAILED] radarbox_live_flights returned exit code 1
+Duration: 1 seconds
+Failed at: 2026-12-13 22:32:09
+==================================================
+==================================================
+[STARTED] radarbox_live_flights
+Date: 2026-12-13 23:55:59
+Default headless: true
+Timeout: 120s
+==================================================
+[ERROR] RadarBox HTTP 401: authorized access required
+[FAILED] radarbox_live_flights returned exit code 1
+Duration: 2 seconds
+Failed at: 2026-12-13 23:56:01
+==================================================
+==================================================
+[STARTED] radarbox_live_flights
+Date: 2026-12-13 23:56:10
+Default headless: true
+Timeout: 120s
+==================================================
+[ERROR] RadarBox HTTP 401: authorized access required
+[FAILED] radarbox_live_flights returned exit code 1
+Duration: 1 seconds
+Failed at: 2026-12-13 23:56:11
+==================================================
+==================================================
+[STARTED] radarbox_live_flights
+Date: 2026-12-13 23:56:17
+Default headless: true
+Timeout: 120s
+==================================================
+[ERROR] RadarBox HTTP 401: authorized access required
+[FAILED] radarbox_live_flights returned exit code 1
+Duration: 1 seconds
+Failed at: 2026-12-13 23:56:18
+==================================================

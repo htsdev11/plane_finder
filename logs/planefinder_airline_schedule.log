@@ -1,0 +1,79 @@
+[STARTED] planefinder_airline_schedule 2026-12-13T21:30:26+05:00
+21:30:27 [INFO] scrapers._browser: Starting Chrome (headless=False)
+21:30:33 [INFO] scrapers._browser: Restored 20 of 20 saved cookies
+==================================================
+[STARTED] planefinder_airline_schedule
+Date: 2026-12-13 22:30:14
+Default headless: true
+Timeout: 120s
+==================================================
+22:30:14 [INFO] scrapers._browser: Starting Chrome (headless=True)
+22:30:14 [INFO] scrapers._browser: Chrome started successfully
+22:30:14 [INFO] scrapers._browser: Opening URL: https://planefinder.net/
+22:30:16 [INFO] scrapers._browser: Page title: Just a moment...
+22:30:16 [WARNING] scrapers._browser: Page status: verification_required
+22:30:16 [ERROR] scrapers._browser: Browser URL: https://planefinder.net/
+22:30:16 [ERROR] scrapers._browser: Browser title: Just a moment...
+22:30:17 [INFO] scrapers._browser: Screenshot saved: /home/tayyab-saeed/PycharmProjects/plan_tracker/logs/browser_debug/20261213_223016_f2df298d/screenshot.png
+22:30:17 [INFO] scrapers._browser: HTML saved: /home/tayyab-saeed/PycharmProjects/plan_tracker/logs/browser_debug/20261213_223016_f2df298d/page.html
+22:30:17 [INFO] scrapers._browser: Browser debug directory: /home/tayyab-saeed/PycharmProjects/plan_tracker/logs/browser_debug/20261213_223016_f2df298d
+22:30:17 [INFO] scrapers._browser: Chrome closed successfully
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "/home/tayyab-saeed/PycharmProjects/plan_tracker/scrapers/planefinder_airline_schedule.py", line 61, in <module>
+    write_output(scrape(args.code, args.airport_code, headless=args.headless), args.output)
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/tayyab-saeed/PycharmProjects/plan_tracker/scrapers/planefinder_airline_schedule.py", line 48, in scrape
+    with PlaneFinderBrowser(headless=headless) as b:
+  File "/home/tayyab-saeed/PycharmProjects/plan_tracker/scrapers/_browser.py", line 528, in __enter__
+    self.start()
+  File "/home/tayyab-saeed/PycharmProjects/plan_tracker/scrapers/_browser.py", line 586, in start
+    self.open(HOME_URL)
+  File "/home/tayyab-saeed/PycharmProjects/plan_tracker/scrapers/_browser.py", line 936, in open
+    self.check_page_access()
+  File "/home/tayyab-saeed/PycharmProjects/plan_tracker/scrapers/_browser.py", line 904, in check_page_access
+    raise ScraperError(message)
+scrapers._common.ScraperError: Upstream security verification required. Debug files: /home/tayyab-saeed/PycharmProjects/plan_tracker/logs/browser_debug/20261213_223016_f2df298d
+[FAILED] planefinder_airline_schedule returned exit code 1
+Duration: 3 seconds
+Failed at: 2026-12-13 22:30:17
+==================================================
+==================================================
+[STARTED] planefinder_airline_schedule
+Date: 2026-12-13 23:37:39
+Default headless: true
+Timeout: 120s
+==================================================
+Request URL: https://data-live-cloud.planefinder.net/api/v4/aircraft/live/bounds/23.5,60.8,37.1,77.9/1797187059
+Response Status: 200
+23:37:41 [INFO] scrapers._common: Saved result to /home/tayyab-saeed/PycharmProjects/plan_tracker/downloaded_files/planefinder_airline_schedule_20261213_233739_28933.json
+--------------- SCRAPER SUMMARY ----------------
+result.observations: 0 records
+------------------------------------------------
+--------------------------------------------------
+[SUCCESS] planefinder_airline_schedule completed successfully
+Duration: 2 seconds
+Output: /home/tayyab-saeed/PycharmProjects/plan_tracker/downloaded_files/planefinder_airline_schedule_20261213_233739_28933.json
+Storage: JSON only (no database ingestion)
+Completed: 2026-12-13 23:37:41
+==================================================
+==================================================
+[STARTED] planefinder_airline_schedule
+Date: 2026-12-13 23:38:12
+Default headless: true
+Timeout: 120s
+==================================================
+Request URL: https://data-live-cloud.planefinder.net/api/v4/aircraft/live/bounds/23.5,60.8,37.1,77.9/1797187092
+Response Status: 200
+23:38:13 [INFO] scrapers._common: Saved result to /home/tayyab-saeed/PycharmProjects/plan_tracker/downloaded_files/planefinder_airline_schedule_20261213_233812_28998.json
+--------------- SCRAPER SUMMARY ----------------
+result.observations: 6 records
+------------------------------------------------
+--------------------------------------------------
+[SUCCESS] planefinder_airline_schedule completed successfully
+Duration: 1 seconds
+Output: /home/tayyab-saeed/PycharmProjects/plan_tracker/downloaded_files/planefinder_airline_schedule_20261213_233812_28998.json
+Storage: JSON only (no database ingestion)
+Completed: 2026-12-13 23:38:13
+==================================================

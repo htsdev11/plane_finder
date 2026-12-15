@@ -1,0 +1,28 @@
+==================================================
+[STARTED] planefinder_flight_search
+Date: 2026-12-13 22:30:56
+Default headless: true
+Timeout: 120s
+==================================================
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "/home/tayyab-saeed/PycharmProjects/plan_tracker/scrapers/planefinder_flight_search.py", line 76, in <module>
+    write_output(asyncio.run(scrape(args.fid)), args.output)
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/asyncio/runners.py", line 194, in run
+    return runner.run(main)
+           ^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/asyncio/runners.py", line 118, in run
+    return self._loop.run_until_complete(task)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/asyncio/base_events.py", line 687, in run_until_complete
+    return future.result()
+           ^^^^^^^^^^^^^^^
+  File "/home/tayyab-saeed/PycharmProjects/plan_tracker/scrapers/planefinder_flight_search.py", line 63, in scrape
+    raise ScraperError(f"upstream returned HTTP {resp.status}")
+scrapers._common.ScraperError: upstream returned HTTP 403
+[FAILED] planefinder_flight_search returned exit code 1
+Duration: 1 seconds
+Failed at: 2026-12-13 22:30:57
+==================================================

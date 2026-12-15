@@ -1,0 +1,3 @@
+#!/bin/bash
+set -euo pipefail
+exec bash "$(dirname "${BASH_SOURCE[0]}")/run_scraper.sh" planefinder_flight_search "$@"

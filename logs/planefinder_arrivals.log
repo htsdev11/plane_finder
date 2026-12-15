@@ -1,0 +1,96 @@
+==================================================
+[STARTED] planefinder_arrivals
+Date: 2026-12-13 22:28:49
+Default headless: true
+Timeout: 120s
+==================================================
+22:28:50 [INFO] scrapers._browser: Starting Chrome (headless=True)
+22:28:50 [INFO] scrapers._browser: Chrome started successfully
+22:28:50 [INFO] scrapers._browser: Opening URL: https://planefinder.net/
+22:28:52 [INFO] scrapers._browser: Page title: Just a moment...
+22:28:52 [WARNING] scrapers._browser: Page status: verification_required
+22:28:52 [ERROR] scrapers._browser: Browser URL: https://planefinder.net/
+22:28:52 [ERROR] scrapers._browser: Browser title: Just a moment...
+22:28:52 [INFO] scrapers._browser: Screenshot saved: /home/tayyab-saeed/PycharmProjects/plan_tracker/logs/browser_debug/20261213_222852_bd751829/screenshot.png
+22:28:52 [INFO] scrapers._browser: HTML saved: /home/tayyab-saeed/PycharmProjects/plan_tracker/logs/browser_debug/20261213_222852_bd751829/page.html
+22:28:52 [INFO] scrapers._browser: Browser debug directory: /home/tayyab-saeed/PycharmProjects/plan_tracker/logs/browser_debug/20261213_222852_bd751829
+22:28:53 [INFO] scrapers._browser: Chrome closed successfully
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "/home/tayyab-saeed/PycharmProjects/plan_tracker/scrapers/planefinder_arrivals.py", line 52, in <module>
+    write_output(scrape(args.airport, headless=args.headless), args.output)
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/tayyab-saeed/PycharmProjects/plan_tracker/scrapers/planefinder_arrivals.py", line 40, in scrape
+    with PlaneFinderBrowser(headless=headless) as b:
+  File "/home/tayyab-saeed/PycharmProjects/plan_tracker/scrapers/_browser.py", line 528, in __enter__
+    self.start()
+  File "/home/tayyab-saeed/PycharmProjects/plan_tracker/scrapers/_browser.py", line 586, in start
+    self.open(HOME_URL)
+  File "/home/tayyab-saeed/PycharmProjects/plan_tracker/scrapers/_browser.py", line 936, in open
+    self.check_page_access()
+  File "/home/tayyab-saeed/PycharmProjects/plan_tracker/scrapers/_browser.py", line 904, in check_page_access
+    raise ScraperError(message)
+scrapers._common.ScraperError: Upstream security verification required. Debug files: /home/tayyab-saeed/PycharmProjects/plan_tracker/logs/browser_debug/20261213_222852_bd751829
+[FAILED] planefinder_arrivals returned exit code 1
+Duration: 4 seconds
+Failed at: 2026-12-13 22:28:53
+==================================================
+==================================================
+[STARTED] planefinder_arrivals
+Date: 2026-12-13 23:31:31
+Default headless: true
+Timeout: 120s
+==================================================
+23:31:31 [INFO] scrapers._common: Saved result to /home/tayyab-saeed/PycharmProjects/plan_tracker/downloaded_files/planefinder_arrivals_20261213_233131_28489.json
+--------------- SCRAPER SUMMARY ----------------
+result.arrivals: 98 records
+------------------------------------------------
+--------------------------------------------------
+[SUCCESS] planefinder_arrivals completed successfully
+Duration: 0 seconds
+Output: /home/tayyab-saeed/PycharmProjects/plan_tracker/downloaded_files/planefinder_arrivals_20261213_233131_28489.json
+Storage: JSON only (no database ingestion)
+Completed: 2026-12-13 23:31:31
+==================================================
+==================================================
+[STARTED] planefinder_arrivals
+Date: 2026-12-13 23:31:47
+Default headless: true
+Timeout: 120s
+==================================================
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "/home/tayyab-saeed/PycharmProjects/plan_tracker/scrapers/planefinder_arrivals.py", line 18, in <module>
+    cli('arrivals')
+  File "/home/tayyab-saeed/PycharmProjects/plan_tracker/scrapers/_airport_board.py", line 92, in cli
+    result = (replay(args.input_file, args.airport, kind) if args.input_file else
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/tayyab-saeed/PycharmProjects/plan_tracker/scrapers/_airport_board.py", line 81, in replay
+    result = parse_board(data, airport_iata, kind, historical=True)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/tayyab-saeed/PycharmProjects/plan_tracker/scrapers/_airport_board.py", line 28, in parse_board
+    raise ScraperError('Historical snapshot airport mismatch')
+scrapers._common.ScraperError: Historical snapshot airport mismatch
+[FAILED] planefinder_arrivals returned exit code 1
+Duration: 0 seconds
+Failed at: 2026-12-13 23:31:47
+==================================================
+==================================================
+[STARTED] planefinder_arrivals
+Date: 2026-12-13 23:33:32
+Default headless: true
+Timeout: 120s
+==================================================
+23:33:32 [INFO] scrapers._common: Saved result to /home/tayyab-saeed/PycharmProjects/plan_tracker/downloaded_files/planefinder_arrivals_20261213_233332_28673.json
+--------------- SCRAPER SUMMARY ----------------
+result.arrivals: 98 records
+------------------------------------------------
+--------------------------------------------------
+[SUCCESS] planefinder_arrivals completed successfully
+Duration: 0 seconds
+Output: /home/tayyab-saeed/PycharmProjects/plan_tracker/downloaded_files/planefinder_arrivals_20261213_233332_28673.json
+Storage: JSON only (no database ingestion)
+Completed: 2026-12-13 23:33:32
+==================================================

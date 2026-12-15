@@ -1,0 +1,95 @@
+==================================================
+[STARTED] radarbox_past_flights
+Date: 2026-12-13 22:32:15
+Default headless: true
+Timeout: 120s
+==================================================
+Traceback (most recent call last):
+  File "/home/tayyab-saeed/PycharmProjects/plan_tracker/venv/lib/python3.12/site-packages/httpx/_transports/default.py", line 101, in map_httpcore_exceptions
+    yield
+  File "/home/tayyab-saeed/PycharmProjects/plan_tracker/venv/lib/python3.12/site-packages/httpx/_transports/default.py", line 394, in handle_async_request
+    resp = await self._pool.handle_async_request(req)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/tayyab-saeed/PycharmProjects/plan_tracker/venv/lib/python3.12/site-packages/httpcore/_async/connection_pool.py", line 256, in handle_async_request
+    raise exc from None
+  File "/home/tayyab-saeed/PycharmProjects/plan_tracker/venv/lib/python3.12/site-packages/httpcore/_async/connection_pool.py", line 236, in handle_async_request
+    response = await connection.handle_async_request(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/tayyab-saeed/PycharmProjects/plan_tracker/venv/lib/python3.12/site-packages/httpcore/_async/connection.py", line 103, in handle_async_request
+    return await self._connection.handle_async_request(request)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/tayyab-saeed/PycharmProjects/plan_tracker/venv/lib/python3.12/site-packages/httpcore/_async/http2.py", line 187, in handle_async_request
+    raise exc
+  File "/home/tayyab-saeed/PycharmProjects/plan_tracker/venv/lib/python3.12/site-packages/httpcore/_async/http2.py", line 150, in handle_async_request
+    status, headers = await self._receive_response(
+                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/tayyab-saeed/PycharmProjects/plan_tracker/venv/lib/python3.12/site-packages/httpcore/_async/http2.py", line 294, in _receive_response
+    event = await self._receive_stream_event(request, stream_id)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/tayyab-saeed/PycharmProjects/plan_tracker/venv/lib/python3.12/site-packages/httpcore/_async/http2.py", line 336, in _receive_stream_event
+    await self._receive_events(request, stream_id)
+  File "/home/tayyab-saeed/PycharmProjects/plan_tracker/venv/lib/python3.12/site-packages/httpcore/_async/http2.py", line 364, in _receive_events
+    events = await self._read_incoming_data(request)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/tayyab-saeed/PycharmProjects/plan_tracker/venv/lib/python3.12/site-packages/httpcore/_async/http2.py", line 455, in _read_incoming_data
+    raise exc
+  File "/home/tayyab-saeed/PycharmProjects/plan_tracker/venv/lib/python3.12/site-packages/httpcore/_async/http2.py", line 441, in _read_incoming_data
+    data = await self._network_stream.read(self.READ_NUM_BYTES, timeout)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/tayyab-saeed/PycharmProjects/plan_tracker/venv/lib/python3.12/site-packages/httpcore/_backends/anyio.py", line 32, in read
+    with map_exceptions(exc_map):
+  File "/usr/lib/python3.12/contextlib.py", line 158, in __exit__
+    self.gen.throw(value)
+  File "/home/tayyab-saeed/PycharmProjects/plan_tracker/venv/lib/python3.12/site-packages/httpcore/_exceptions.py", line 14, in map_exceptions
+    raise to_exc(exc) from exc
+httpcore.ReadTimeout
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "/home/tayyab-saeed/PycharmProjects/plan_tracker/scrapers/radarbox_past_flights.py", line 61, in <module>
+    write_output(asyncio.run(scrape(args.zoom, args.bounds, args.t)), args.output)
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/asyncio/runners.py", line 194, in run
+    return runner.run(main)
+           ^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/asyncio/runners.py", line 118, in run
+    return self._loop.run_until_complete(task)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/asyncio/base_events.py", line 687, in run_until_complete
+    return future.result()
+           ^^^^^^^^^^^^^^^
+  File "/home/tayyab-saeed/PycharmProjects/plan_tracker/scrapers/radarbox_past_flights.py", line 48, in scrape
+    resp = await client.get(url, headers=RADARBOX_HEADERS)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/tayyab-saeed/PycharmProjects/plan_tracker/venv/lib/python3.12/site-packages/httpx/_client.py", line 1768, in get
+    return await self.request(
+           ^^^^^^^^^^^^^^^^^^^
+  File "/home/tayyab-saeed/PycharmProjects/plan_tracker/venv/lib/python3.12/site-packages/httpx/_client.py", line 1540, in request
+    return await self.send(request, auth=auth, follow_redirects=follow_redirects)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/tayyab-saeed/PycharmProjects/plan_tracker/venv/lib/python3.12/site-packages/httpx/_client.py", line 1629, in send
+    response = await self._send_handling_auth(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/tayyab-saeed/PycharmProjects/plan_tracker/venv/lib/python3.12/site-packages/httpx/_client.py", line 1657, in _send_handling_auth
+    response = await self._send_handling_redirects(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/tayyab-saeed/PycharmProjects/plan_tracker/venv/lib/python3.12/site-packages/httpx/_client.py", line 1694, in _send_handling_redirects
+    response = await self._send_single_request(request)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/tayyab-saeed/PycharmProjects/plan_tracker/venv/lib/python3.12/site-packages/httpx/_client.py", line 1730, in _send_single_request
+    response = await transport.handle_async_request(request)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/tayyab-saeed/PycharmProjects/plan_tracker/venv/lib/python3.12/site-packages/httpx/_transports/default.py", line 393, in handle_async_request
+    with map_httpcore_exceptions():
+  File "/usr/lib/python3.12/contextlib.py", line 158, in __exit__
+    self.gen.throw(value)
+  File "/home/tayyab-saeed/PycharmProjects/plan_tracker/venv/lib/python3.12/site-packages/httpx/_transports/default.py", line 118, in map_httpcore_exceptions
+    raise mapped_exc(message) from exc
+httpx.ReadTimeout
+[FAILED] radarbox_past_flights returned exit code 1
+Duration: 60 seconds
+Failed at: 2026-12-13 22:33:15
+==================================================

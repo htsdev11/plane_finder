@@ -1,0 +1,75 @@
+[STARTED] planefinder_airports_list 2026-12-13T21:31:17+05:00
+21:31:18 [INFO] scrapers._common: Saved result to /home/tayyab-saeed/PycharmProjects/plan_tracker/downloaded_files/planefinder_airports_list_20261213_213117_16918.json
+--------------- SCRAPER SUMMARY ----------------
+result.payload: 5005 records
+------------------------------------------------
+[SUCCESS] planefinder_airports_list completed in 2 seconds
+Output: /home/tayyab-saeed/PycharmProjects/plan_tracker/downloaded_files/planefinder_airports_list_20261213_213117_16918.json (JSON only; no database ingestion)
+==================================================
+[STARTED] planefinder_airports_list
+Date: 2026-12-13 22:28:41
+Default headless: true
+Timeout: 120s
+==================================================
+22:28:42 [INFO] scrapers._common: Saved result to /home/tayyab-saeed/PycharmProjects/plan_tracker/downloaded_files/planefinder_airports_list_20261213_222841_22012.json
+--------------- SCRAPER SUMMARY ----------------
+result.payload: 5005 records
+------------------------------------------------
+--------------------------------------------------
+[SUCCESS] planefinder_airports_list completed successfully
+Duration: 1 seconds
+Output: /home/tayyab-saeed/PycharmProjects/plan_tracker/downloaded_files/planefinder_airports_list_20261213_222841_22012.json
+Storage: JSON only (no database ingestion)
+Completed: 2026-12-13 22:28:42
+==================================================
+==================================================
+[STARTED] Airport ingestion 2026-12-13T22:41:01+05:00
+23 objects imported automatically (use -v 2 for details).
+
+[INFO] Reading existing JSON: downloaded_files/planefinder_airports_list_20261213_222841_22012.json
+[INFO] Saving airports to PostgreSQL...
+Skipping airport row 503: Invalid IATA code
+Skipping airport row 919: Invalid IATA code
+Skipping airport row 3502: Invalid IATA code
+Skipping airport row 3543: Invalid IATA code
+Skipping airport row 4749: Invalid IATA code
+Skipping airport row 4808: Invalid IATA code
+--------------- SCRAPER SUMMARY ----------------
+Total airports received  : 5005
+Processed                : 4999
+New airports             : 0
+Updated airports         : 0
+Unchanged airports       : 4999
+Skipped                  : 6
+Failed                   : 0
+------------------------------------------------
+[SUCCESS] Airport ingestion completed successfully.
+Duration: 20 seconds
+Completed: 2026-12-13T22:41:21+05:00
+==================================================
+==================================================
+[STARTED] Airport ingestion 2026-12-13T22:41:25+05:00
+23 objects imported automatically (use -v 2 for details).
+
+[INFO] Downloading airport list...
+[INFO] JSON saved: /home/tayyab-saeed/PycharmProjects/plan_tracker/downloaded_files/planefinder_airports_list_20261213_224125_24889.json
+[INFO] Saving airports to PostgreSQL...
+Skipping airport row 503: Invalid IATA code
+Skipping airport row 919: Invalid IATA code
+Skipping airport row 3502: Invalid IATA code
+Skipping airport row 3543: Invalid IATA code
+Skipping airport row 4749: Invalid IATA code
+Skipping airport row 4808: Invalid IATA code
+--------------- SCRAPER SUMMARY ----------------
+Total airports received  : 5005
+Processed                : 4999
+New airports             : 0
+Updated airports         : 0
+Unchanged airports       : 4999
+Skipped                  : 6
+Failed                   : 0
+------------------------------------------------
+[SUCCESS] Airport ingestion completed successfully.
+Duration: 19 seconds
+Completed: 2026-12-13T22:41:44+05:00
+==================================================

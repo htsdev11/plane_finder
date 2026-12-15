@@ -1,0 +1,117 @@
+==================================================
+[STARTED] planefinder_flight_path
+Date: 2026-12-13 22:33:39
+Default headless: true
+Timeout: 120s
+==================================================
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "/home/tayyab-saeed/PycharmProjects/plan_tracker/scrapers/planefinder_flight_path.py", line 121, in <module>
+    result = asyncio.run(scrape(args.fid, args.hours))
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/asyncio/runners.py", line 194, in run
+    return runner.run(main)
+           ^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/asyncio/runners.py", line 118, in run
+    return self._loop.run_until_complete(task)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/asyncio/base_events.py", line 687, in run_until_complete
+    return future.result()
+           ^^^^^^^^^^^^^^^
+  File "/home/tayyab-saeed/PycharmProjects/plan_tracker/scrapers/planefinder_flight_path.py", line 110, in scrape
+    decoded = await fetch_decoded(fid, hours, session)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/tayyab-saeed/PycharmProjects/plan_tracker/scrapers/planefinder_flight_path.py", line 98, in fetch_decoded
+    raise ScraperError(f"upstream returned HTTP {resp.status}")
+scrapers._common.ScraperError: upstream returned HTTP 403
+[FAILED] planefinder_flight_path returned exit code 1
+Duration: 1 seconds
+Failed at: 2026-12-13 22:33:40
+==================================================
+==================================================
+[STARTED] planefinder_flight_path
+Date: 2026-12-14 00:12:34
+Default headless: true
+Timeout: 120s
+==================================================
+[ERROR] [Errno 2] No such file or directory: 'downloaded_files/planefinder_flight_path_historical_40.json'
+[FAILED] planefinder_flight_path returned exit code 1
+Duration: 0 seconds
+Failed at: 2026-12-14 00:12:34
+==================================================
+==================================================
+[STARTED] planefinder_flight_path
+Date: 2026-12-14 00:12:39
+Default headless: true
+Timeout: 120s
+==================================================
+[ERROR] [Errno 2] No such file or directory: 'downloaded_files/planefinder_flight_path_historical_22.json'
+[FAILED] planefinder_flight_path returned exit code 1
+Duration: 1 seconds
+Failed at: 2026-12-14 00:12:40
+==================================================
+==================================================
+[STARTED] planefinder_flight_path
+Date: 2026-12-14 00:15:39
+Default headless: true
+Timeout: 120s
+==================================================
+00:15:39 [INFO] scrapers._common: Saved result to /home/tayyab-saeed/PycharmProjects/plan_tracker/downloaded_files/planefinder_flight_path_20261214_001539_31477.json
+--------------- SCRAPER SUMMARY ----------------
+result.points: 633 records
+result.legacy_info.phs: 0 records
+------------------------------------------------
+--------------------------------------------------
+[SUCCESS] planefinder_flight_path completed successfully
+Duration: 0 seconds
+Output: /home/tayyab-saeed/PycharmProjects/plan_tracker/downloaded_files/planefinder_flight_path_20261214_001539_31477.json
+Storage: JSON only (no database ingestion)
+Completed: 2026-12-14 00:15:39
+==================================================
+==================================================
+[STARTED] planefinder_flight_path
+Date: 2026-12-14 00:15:45
+Default headless: true
+Timeout: 120s
+==================================================
+00:15:46 [INFO] scrapers._common: Saved result to /home/tayyab-saeed/PycharmProjects/plan_tracker/downloaded_files/planefinder_flight_path_20261214_001545_31513.json
+--------------- SCRAPER SUMMARY ----------------
+result.points: 1928 records
+result.legacy_info.phs: 0 records
+------------------------------------------------
+--------------------------------------------------
+[SUCCESS] planefinder_flight_path completed successfully
+Duration: 1 seconds
+Output: /home/tayyab-saeed/PycharmProjects/plan_tracker/downloaded_files/planefinder_flight_path_20261214_001545_31513.json
+Storage: JSON only (no database ingestion)
+Completed: 2026-12-14 00:15:46
+==================================================
+==================================================
+[STARTED] planefinder_flight_path
+Date: 2026-12-14 00:16:15
+Default headless: true
+Timeout: 120s
+==================================================
+[ERROR] Historical path identifier mismatch
+[FAILED] planefinder_flight_path returned exit code 1
+Duration: 0 seconds
+Failed at: 2026-12-14 00:16:15
+==================================================
+==================================================
+[STARTED] planefinder_flight_path
+Date: 2026-12-14 00:30:39
+Default headless: true
+Timeout: 120s
+==================================================
+00:30:39 [INFO] scrapers._common: Saved result to /tmp/plan_tracker.planefinder_flight_path.4WrxMXkU/result.json
+--------------- SCRAPER SUMMARY ----------------
+result.points: 633 records
+result.legacy_info.phs: 0 records
+------------------------------------------------
+--------------------------------------------------
+[SUCCESS] planefinder_flight_path completed successfully
+Duration: 0 seconds
+Storage: temporary validation only (no persistent JSON or database ingestion)
+Completed: 2026-12-14 00:30:39
+==================================================

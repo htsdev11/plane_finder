@@ -1,0 +1,17 @@
+==================================================
+[STARTED] planefinder_live_flights
+Date: 2026-12-13 22:31:53
+Default headless: true
+Timeout: 120s
+==================================================
+22:31:54 [INFO] scrapers._common: Saved result to /home/tayyab-saeed/PycharmProjects/plan_tracker/downloaded_files/planefinder_live_flights_20261213_223153_23412.json
+--------------- SCRAPER SUMMARY ----------------
+result.aircraft: 6 records
+------------------------------------------------
+--------------------------------------------------
+[SUCCESS] planefinder_live_flights completed successfully
+Duration: 1 seconds
+Output: /home/tayyab-saeed/PycharmProjects/plan_tracker/downloaded_files/planefinder_live_flights_20261213_223153_23412.json
+Storage: JSON only (no database ingestion)
+Completed: 2026-12-13 22:31:54
+==================================================

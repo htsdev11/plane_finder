@@ -1,0 +1,159 @@
+[STARTED] planefinder_aircraft_live_data 2026-12-13T21:30:16+05:00
+usage: planefinder_aircraft_live_data.py [-h] [-o OUTPUT] [-v] [--headless]
+                                         adshex flight_number
+planefinder_aircraft_live_data.py: error: the following arguments are required: adshex, flight_number
+[FAILED] planefinder_aircraft_live_data exit=2 duration=0s
+==================================================
+[STARTED] planefinder_aircraft_live_data
+Date: 2026-12-13 22:30:48
+Default headless: true
+Timeout: 120s
+==================================================
+22:30:48 [INFO] scrapers._browser: Starting Chrome (headless=True)
+22:30:48 [INFO] scrapers._browser: Chrome started successfully
+22:30:48 [INFO] scrapers._browser: Opening URL: https://planefinder.net/
+22:30:50 [INFO] scrapers._browser: Page title: Just a moment...
+22:30:50 [WARNING] scrapers._browser: Page status: verification_required
+22:30:50 [ERROR] scrapers._browser: Browser URL: https://planefinder.net/
+22:30:50 [ERROR] scrapers._browser: Browser title: Just a moment...
+22:30:51 [INFO] scrapers._browser: Screenshot saved: /home/tayyab-saeed/PycharmProjects/plan_tracker/logs/browser_debug/20261213_223050_704b4b45/screenshot.png
+22:30:51 [INFO] scrapers._browser: HTML saved: /home/tayyab-saeed/PycharmProjects/plan_tracker/logs/browser_debug/20261213_223050_704b4b45/page.html
+22:30:51 [INFO] scrapers._browser: Browser debug directory: /home/tayyab-saeed/PycharmProjects/plan_tracker/logs/browser_debug/20261213_223050_704b4b45
+22:30:51 [INFO] scrapers._browser: Chrome closed successfully
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "/home/tayyab-saeed/PycharmProjects/plan_tracker/scrapers/planefinder_aircraft_live_data.py", line 123, in <module>
+    write_output(scrape(args.adshex, args.flight_number, headless=args.headless), args.output)
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/tayyab-saeed/PycharmProjects/plan_tracker/scrapers/planefinder_aircraft_live_data.py", line 110, in scrape
+    with PlaneFinderBrowser(headless=headless) as b:
+  File "/home/tayyab-saeed/PycharmProjects/plan_tracker/scrapers/_browser.py", line 528, in __enter__
+    self.start()
+  File "/home/tayyab-saeed/PycharmProjects/plan_tracker/scrapers/_browser.py", line 586, in start
+    self.open(HOME_URL)
+  File "/home/tayyab-saeed/PycharmProjects/plan_tracker/scrapers/_browser.py", line 936, in open
+    self.check_page_access()
+  File "/home/tayyab-saeed/PycharmProjects/plan_tracker/scrapers/_browser.py", line 904, in check_page_access
+    raise ScraperError(message)
+scrapers._common.ScraperError: Upstream security verification required. Debug files: /home/tayyab-saeed/PycharmProjects/plan_tracker/logs/browser_debug/20261213_223050_704b4b45
+[FAILED] planefinder_aircraft_live_data returned exit code 1
+Duration: 3 seconds
+Failed at: 2026-12-13 22:30:51
+==================================================
+==================================================
+[STARTED] planefinder_aircraft_live_data
+Date: 2026-12-13 23:50:26
+Default headless: true
+Timeout: 120s
+==================================================
+23:50:26 [INFO] scrapers._common: Saved result to /home/tayyab-saeed/PycharmProjects/plan_tracker/downloaded_files/planefinder_aircraft_live_data_20261213_235026_29580.json
+--------------- SCRAPER SUMMARY ----------------
+Structured response objects: 1 (not a verified row count)
+------------------------------------------------
+--------------------------------------------------
+[SUCCESS] planefinder_aircraft_live_data completed successfully
+Duration: 0 seconds
+Output: /home/tayyab-saeed/PycharmProjects/plan_tracker/downloaded_files/planefinder_aircraft_live_data_20261213_235026_29580.json
+Storage: JSON only (no database ingestion)
+Completed: 2026-12-13 23:50:26
+==================================================
+==================================================
+[STARTED] planefinder_aircraft_live_data
+Date: 2026-12-13 23:50:34
+Default headless: true
+Timeout: 120s
+==================================================
+23:50:34 [INFO] scrapers._common: Saved result to /home/tayyab-saeed/PycharmProjects/plan_tracker/downloaded_files/planefinder_aircraft_live_data_20261213_235034_29626.json
+--------------- SCRAPER SUMMARY ----------------
+Structured response objects: 1 (not a verified row count)
+------------------------------------------------
+--------------------------------------------------
+[SUCCESS] planefinder_aircraft_live_data completed successfully
+Duration: 0 seconds
+Output: /home/tayyab-saeed/PycharmProjects/plan_tracker/downloaded_files/planefinder_aircraft_live_data_20261213_235034_29626.json
+Storage: JSON only (no database ingestion)
+Completed: 2026-12-13 23:50:34
+==================================================
+==================================================
+[STARTED] planefinder_aircraft_live_data
+Date: 2026-12-13 23:50:38
+Default headless: true
+Timeout: 120s
+==================================================
+Request URL: https://data-live-cloud.planefinder.net/api/v4/aircraft/live/bounds/23.5,60.8,37.1,77.9/1797187839
+Response Status: 200
+23:50:40 [INFO] scrapers._common: Saved result to /home/tayyab-saeed/PycharmProjects/plan_tracker/downloaded_files/planefinder_aircraft_live_data_20261213_235038_29659.json
+--------------- SCRAPER SUMMARY ----------------
+Structured response objects: 1 (not a verified row count)
+------------------------------------------------
+--------------------------------------------------
+[SUCCESS] planefinder_aircraft_live_data completed successfully
+Duration: 2 seconds
+Output: /home/tayyab-saeed/PycharmProjects/plan_tracker/downloaded_files/planefinder_aircraft_live_data_20261213_235038_29659.json
+Storage: JSON only (no database ingestion)
+Completed: 2026-12-13 23:50:40
+==================================================
+==================================================
+[STARTED] planefinder_aircraft_live_data
+Date: 2026-12-13 23:51:01
+Default headless: true
+Timeout: 120s
+==================================================
+23:51:02 [INFO] scrapers._common: Saved result to /home/tayyab-saeed/PycharmProjects/plan_tracker/downloaded_files/planefinder_aircraft_live_data_20261213_235101_29717.json
+Upstream did not return a successful result
+[FAILED] Missing, empty or unsuccessful result
+==================================================
+[STARTED] planefinder_aircraft_live_data
+Date: 2026-12-14 00:06:32
+Default headless: true
+Timeout: 120s
+==================================================
+00:06:32 [INFO] scrapers._common: Saved result to /home/tayyab-saeed/PycharmProjects/plan_tracker/downloaded_files/planefinder_aircraft_live_data_20261214_000632_30816.json
+--------------- SCRAPER SUMMARY ----------------
+No matching observation (valid search result)
+------------------------------------------------
+--------------------------------------------------
+[SUCCESS] planefinder_aircraft_live_data completed successfully
+Duration: 0 seconds
+Output: /home/tayyab-saeed/PycharmProjects/plan_tracker/downloaded_files/planefinder_aircraft_live_data_20261214_000632_30816.json
+Storage: JSON only (no database ingestion)
+Completed: 2026-12-14 00:06:32
+==================================================
+==================================================
+[STARTED] planefinder_aircraft_live_data
+Date: 2026-12-14 00:30:22
+Default headless: true
+Timeout: 120s
+==================================================
+Request URL: https://data-live-cloud.planefinder.net/api/v4/aircraft/live/bounds/23.5,60.8,37.1,77.9/1797190222
+Response Status: 200
+00:30:23 [INFO] scrapers._common: Saved result to /tmp/plan_tracker.planefinder_aircraft_live_data.KX8YtQqQ/result.json
+--------------- SCRAPER SUMMARY ----------------
+Structured response objects: 1 (not a verified row count)
+------------------------------------------------
+--------------------------------------------------
+[SUCCESS] planefinder_aircraft_live_data completed successfully
+Duration: 1 seconds
+Storage: temporary validation only (no persistent JSON or database ingestion)
+Completed: 2026-12-14 00:30:23
+==================================================
+==================================================
+[STARTED] planefinder_aircraft_live_data
+Date: 2026-12-14 00:30:31
+Default headless: true
+Timeout: 120s
+==================================================
+Request URL: https://data-live-cloud.planefinder.net/api/v4/aircraft/live/bounds/23.5,60.8,37.1,77.9/1797190232
+Response Status: 200
+00:30:32 [INFO] scrapers._common: Saved result to /tmp/plan_tracker.planefinder_aircraft_live_data.hpZW2bQd/result.json
+--------------- SCRAPER SUMMARY ----------------
+Structured response objects: 1 (not a verified row count)
+------------------------------------------------
+--------------------------------------------------
+[SUCCESS] planefinder_aircraft_live_data completed successfully
+Duration: 1 seconds
+Output: /home/tayyab-saeed/PycharmProjects/plan_tracker/downloaded_files/planefinder_aircraft_live_data_20261214_003032_32645.json
+Storage: JSON only (no database ingestion)
+Completed: 2026-12-14 00:30:32
+==================================================

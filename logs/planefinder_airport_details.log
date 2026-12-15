@@ -1,0 +1,261 @@
+[STARTED] planefinder_airport_details 2026-12-13T21:31:26+05:00
+21:31:27 [INFO] scrapers._browser: Starting Chrome (headless=False)
+[FAILED] planefinder_airport_details exit=124 duration=121s
+[STARTED] planefinder_airport_details 2026-12-13T21:55:54+05:00
+21:55:54 [INFO] scrapers._browser: Starting Chrome (headless=False)
+
+Warning: INFO: chromedriver not found. Getting it now:
+
+*** Getting chromedriver 150.0.7871.124 (Legacy Version)
+
+Downloading chromedriver-linux64.zip from:
+https://storage.googleapis.com/chrome-for-testing-public/150.0.7871.124/linux64/chromedriver-linux64.zip ...
+Download Complete!
+
+Extracting ['chromedriver'] from chromedriver-linux64.zip:
+Unzip Complete!
+
+['chromedriver'] was saved to:
+/home/tayyab-saeed/PycharmProjects/plan_tracker/venv/lib/python3.12/site-packages/seleniumbase/drivers/
+chromedriver
+
+[chromedriver 150.0.7871.124] is ready for use!
+
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "/home/tayyab-saeed/PycharmProjects/plan_tracker/scrapers/planefinder_airport_details.py", line 56, in <module>
+    write_output(scrape(args.airport, headless=args.headless), args.output)
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/tayyab-saeed/PycharmProjects/plan_tracker/scrapers/planefinder_airport_details.py", line 44, in scrape
+    with PlaneFinderBrowser(headless=headless) as b:
+  File "/home/tayyab-saeed/PycharmProjects/plan_tracker/scrapers/_browser.py", line 446, in __enter__
+    self.start()
+  File "/home/tayyab-saeed/PycharmProjects/plan_tracker/scrapers/_browser.py", line 466, in start
+    self.open(HOME_URL)
+  File "/home/tayyab-saeed/PycharmProjects/plan_tracker/scrapers/_browser.py", line 503, in open
+    raise ScraperError("Upstream access denied or verification required; stopping this run")
+scrapers._common.ScraperError: Upstream access denied or verification required; stopping this run
+[FAILED] planefinder_airport_details exit=1 duration=8s
+==================================================
+[STARTED] planefinder_airport_details
+Date: 2026-12-13 21:58:54
+Default headless: true
+Timeout: 120s
+==================================================
+21:58:54 [INFO] scrapers._browser: Starting Chrome (headless=True)
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "/home/tayyab-saeed/PycharmProjects/plan_tracker/scrapers/planefinder_airport_details.py", line 56, in <module>
+    write_output(scrape(args.airport, headless=args.headless), args.output)
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/tayyab-saeed/PycharmProjects/plan_tracker/scrapers/planefinder_airport_details.py", line 44, in scrape
+    with PlaneFinderBrowser(headless=headless) as b:
+  File "/home/tayyab-saeed/PycharmProjects/plan_tracker/scrapers/_browser.py", line 446, in __enter__
+    self.start()
+  File "/home/tayyab-saeed/PycharmProjects/plan_tracker/scrapers/_browser.py", line 466, in start
+    self.open(HOME_URL)
+  File "/home/tayyab-saeed/PycharmProjects/plan_tracker/scrapers/_browser.py", line 503, in open
+    raise ScraperError("Upstream access denied or verification required; stopping this run")
+scrapers._common.ScraperError: Upstream access denied or verification required; stopping this run
+[FAILED] planefinder_airport_details returned exit code 1
+Duration: 2 seconds
+Failed at: 2026-12-13 21:58:56
+==================================================
+==================================================
+[STARTED] planefinder_airport_details
+Date: 2026-12-13 22:00:55
+Default headless: true
+Timeout: 120s
+==================================================
+22:00:55 [INFO] scrapers._browser: Starting Chrome (headless=True)
+22:00:55 [INFO] scrapers._browser: Chrome started successfully
+22:00:55 [INFO] scrapers._browser: Opening URL: https://planefinder.net/
+22:00:56 [INFO] scrapers._browser: Page title: Just a moment...
+22:00:56 [ERROR] scrapers._browser: Browser URL: https://planefinder.net/
+22:00:56 [ERROR] scrapers._browser: Browser title: Just a moment...
+22:00:56 [INFO] scrapers._browser: Screenshot saved: /home/tayyab-saeed/PycharmProjects/plan_tracker/logs/browser_debug/20261213_220056_196e481c/screenshot.png
+22:00:56 [INFO] scrapers._browser: HTML saved: /home/tayyab-saeed/PycharmProjects/plan_tracker/logs/browser_debug/20261213_220056_196e481c/page.html
+22:00:56 [INFO] scrapers._browser: Browser debug directory: /home/tayyab-saeed/PycharmProjects/plan_tracker/logs/browser_debug/20261213_220056_196e481c
+22:00:56 [INFO] scrapers._browser: Chrome closed successfully
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "/home/tayyab-saeed/PycharmProjects/plan_tracker/scrapers/planefinder_airport_details.py", line 56, in <module>
+    write_output(scrape(args.airport, headless=args.headless), args.output)
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/tayyab-saeed/PycharmProjects/plan_tracker/scrapers/planefinder_airport_details.py", line 44, in scrape
+    with PlaneFinderBrowser(headless=headless) as b:
+  File "/home/tayyab-saeed/PycharmProjects/plan_tracker/scrapers/_browser.py", line 515, in __enter__
+    self.start()
+  File "/home/tayyab-saeed/PycharmProjects/plan_tracker/scrapers/_browser.py", line 565, in start
+    self.open(HOME_URL)
+  File "/home/tayyab-saeed/PycharmProjects/plan_tracker/scrapers/_browser.py", line 858, in open
+    raise ScraperError(message)
+scrapers._common.ScraperError: Upstream access denied or verification required; stopping this run. Debug files: /home/tayyab-saeed/PycharmProjects/plan_tracker/logs/browser_debug/20261213_220056_196e481c
+[FAILED] planefinder_airport_details returned exit code 1
+Duration: 1 seconds
+Failed at: 2026-12-13 22:00:56
+==================================================
+==================================================
+[STARTED] planefinder_airport_details
+Date: 2026-12-13 22:05:06
+Default headless: true
+Timeout: 120s
+==================================================
+22:05:06 [INFO] scrapers._browser: Starting Chrome (headless=True)
+22:05:07 [INFO] scrapers._browser: Chrome started successfully
+22:05:07 [INFO] scrapers._browser: Opening URL: https://planefinder.net/
+22:05:07 [INFO] scrapers._browser: Page title: Just a moment...
+22:05:07 [WARNING] scrapers._browser: Page status: verification_required
+22:05:07 [ERROR] scrapers._browser: Browser URL: https://planefinder.net/
+22:05:07 [ERROR] scrapers._browser: Browser title: Just a moment...
+22:05:07 [INFO] scrapers._browser: Screenshot saved: /home/tayyab-saeed/PycharmProjects/plan_tracker/logs/browser_debug/20261213_220507_1346b77d/screenshot.png
+22:05:07 [INFO] scrapers._browser: HTML saved: /home/tayyab-saeed/PycharmProjects/plan_tracker/logs/browser_debug/20261213_220507_1346b77d/page.html
+22:05:07 [INFO] scrapers._browser: Browser debug directory: /home/tayyab-saeed/PycharmProjects/plan_tracker/logs/browser_debug/20261213_220507_1346b77d
+22:05:08 [INFO] scrapers._browser: Chrome closed successfully
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "/home/tayyab-saeed/PycharmProjects/plan_tracker/scrapers/planefinder_airport_details.py", line 56, in <module>
+    write_output(scrape(args.airport, headless=args.headless), args.output)
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/tayyab-saeed/PycharmProjects/plan_tracker/scrapers/planefinder_airport_details.py", line 44, in scrape
+    with PlaneFinderBrowser(headless=headless) as b:
+  File "/home/tayyab-saeed/PycharmProjects/plan_tracker/scrapers/_browser.py", line 528, in __enter__
+    self.start()
+  File "/home/tayyab-saeed/PycharmProjects/plan_tracker/scrapers/_browser.py", line 586, in start
+    self.open(HOME_URL)
+  File "/home/tayyab-saeed/PycharmProjects/plan_tracker/scrapers/_browser.py", line 936, in open
+    self.check_page_access()
+  File "/home/tayyab-saeed/PycharmProjects/plan_tracker/scrapers/_browser.py", line 904, in check_page_access
+    raise ScraperError(message)
+scrapers._common.ScraperError: Upstream security verification required. Debug files: /home/tayyab-saeed/PycharmProjects/plan_tracker/logs/browser_debug/20261213_220507_1346b77d
+[FAILED] planefinder_airport_details returned exit code 1
+Duration: 2 seconds
+Failed at: 2026-12-13 22:05:08
+==================================================
+==================================================
+[STARTED] planefinder_airport_details
+Date: 2026-12-13 22:05:30
+Default headless: true
+Timeout: 120s
+==================================================
+22:05:31 [INFO] scrapers._browser: Starting Chrome (headless=True)
+22:05:31 [INFO] scrapers._browser: Chrome started successfully
+22:05:31 [INFO] scrapers._browser: Opening URL: https://planefinder.net/
+22:05:32 [INFO] scrapers._browser: Page title: Just a moment...
+22:05:32 [WARNING] scrapers._browser: Page status: verification_required
+22:05:32 [ERROR] scrapers._browser: Browser URL: https://planefinder.net/
+22:05:32 [ERROR] scrapers._browser: Browser title: Just a moment...
+22:05:32 [INFO] scrapers._browser: Screenshot saved: /home/tayyab-saeed/PycharmProjects/plan_tracker/logs/browser_debug/20261213_220532_7954d7db/screenshot.png
+22:05:32 [INFO] scrapers._browser: HTML saved: /home/tayyab-saeed/PycharmProjects/plan_tracker/logs/browser_debug/20261213_220532_7954d7db/page.html
+22:05:32 [INFO] scrapers._browser: Browser debug directory: /home/tayyab-saeed/PycharmProjects/plan_tracker/logs/browser_debug/20261213_220532_7954d7db
+22:05:32 [INFO] scrapers._browser: Chrome closed successfully
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "/home/tayyab-saeed/PycharmProjects/plan_tracker/scrapers/planefinder_airport_details.py", line 56, in <module>
+    write_output(scrape(args.airport, headless=args.headless), args.output)
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/tayyab-saeed/PycharmProjects/plan_tracker/scrapers/planefinder_airport_details.py", line 44, in scrape
+    with PlaneFinderBrowser(headless=headless) as b:
+  File "/home/tayyab-saeed/PycharmProjects/plan_tracker/scrapers/_browser.py", line 528, in __enter__
+    self.start()
+  File "/home/tayyab-saeed/PycharmProjects/plan_tracker/scrapers/_browser.py", line 586, in start
+    self.open(HOME_URL)
+  File "/home/tayyab-saeed/PycharmProjects/plan_tracker/scrapers/_browser.py", line 936, in open
+    self.check_page_access()
+  File "/home/tayyab-saeed/PycharmProjects/plan_tracker/scrapers/_browser.py", line 904, in check_page_access
+    raise ScraperError(message)
+scrapers._common.ScraperError: Upstream security verification required. Debug files: /home/tayyab-saeed/PycharmProjects/plan_tracker/logs/browser_debug/20261213_220532_7954d7db
+[FAILED] planefinder_airport_details returned exit code 1
+Duration: 2 seconds
+Failed at: 2026-12-13 22:05:32
+==================================================
+==================================================
+[STARTED] planefinder_airport_details
+Date: 2026-12-13 23:17:11
+Default headless: true
+Timeout: 120s
+==================================================
+23:17:12 [INFO] scrapers._common: Saved result to /home/tayyab-saeed/PycharmProjects/plan_tracker/downloaded_files/planefinder_airport_details_20261213_231711_27390.json
+--------------- SCRAPER SUMMARY ----------------
+result.details: 1 records
+------------------------------------------------
+--------------------------------------------------
+[SUCCESS] planefinder_airport_details completed successfully
+Duration: 1 seconds
+Output: /home/tayyab-saeed/PycharmProjects/plan_tracker/downloaded_files/planefinder_airport_details_20261213_231711_27390.json
+Storage: JSON only (no database ingestion)
+Completed: 2026-12-13 23:17:12
+==================================================
+==================================================
+[STARTED] planefinder_airport_details
+Date: 2026-12-13 23:18:36
+Default headless: true
+Timeout: 120s
+==================================================
+23:18:37 [INFO] scrapers._common: Saved result to /home/tayyab-saeed/PycharmProjects/plan_tracker/downloaded_files/planefinder_airport_details_20261213_231836_27482.json
+--------------- SCRAPER SUMMARY ----------------
+result.details: 1 records
+------------------------------------------------
+--------------------------------------------------
+[SUCCESS] planefinder_airport_details completed successfully
+Duration: 1 seconds
+Output: /home/tayyab-saeed/PycharmProjects/plan_tracker/downloaded_files/planefinder_airport_details_20261213_231836_27482.json
+Storage: JSON only (no database ingestion)
+Completed: 2026-12-13 23:18:37
+==================================================
+==================================================
+[STARTED] planefinder_airport_details
+Date: 2026-12-13 23:18:51
+Default headless: true
+Timeout: 120s
+==================================================
+23:18:52 [INFO] scrapers._common: Saved result to /home/tayyab-saeed/PycharmProjects/plan_tracker/downloaded_files/planefinder_airport_details_20261213_231851_27516.json
+--------------- SCRAPER SUMMARY ----------------
+result.details: 1 records
+------------------------------------------------
+--------------------------------------------------
+[SUCCESS] planefinder_airport_details completed successfully
+Duration: 1 seconds
+Output: /home/tayyab-saeed/PycharmProjects/plan_tracker/downloaded_files/planefinder_airport_details_20261213_231851_27516.json
+Storage: JSON only (no database ingestion)
+Completed: 2026-12-13 23:18:52
+==================================================
+==================================================
+[STARTED] planefinder_airport_details
+Date: 2026-12-13 23:19:06
+Default headless: true
+Timeout: 120s
+==================================================
+23:19:07 [INFO] scrapers._common: Saved result to /home/tayyab-saeed/PycharmProjects/plan_tracker/downloaded_files/planefinder_airport_details_20261213_231906_27570.json
+--------------- SCRAPER SUMMARY ----------------
+result.details: 1 records
+------------------------------------------------
+--------------------------------------------------
+[SUCCESS] planefinder_airport_details completed successfully
+Duration: 1 seconds
+Output: /home/tayyab-saeed/PycharmProjects/plan_tracker/downloaded_files/planefinder_airport_details_20261213_231906_27570.json
+Storage: JSON only (no database ingestion)
+Completed: 2026-12-13 23:19:07
+==================================================
+==================================================
+[STARTED] planefinder_airport_details
+Date: 2026-12-13 23:19:14
+Default headless: true
+Timeout: 120s
+==================================================
+23:19:14 [INFO] scrapers._common: Saved result to /home/tayyab-saeed/PycharmProjects/plan_tracker/downloaded_files/planefinder_airport_details_20261213_231914_27605.json
+--------------- SCRAPER SUMMARY ----------------
+result.details: 1 records
+------------------------------------------------
+--------------------------------------------------
+[SUCCESS] planefinder_airport_details completed successfully
+Duration: 0 seconds
+Output: /home/tayyab-saeed/PycharmProjects/plan_tracker/downloaded_files/planefinder_airport_details_20261213_231914_27605.json
+Storage: JSON only (no database ingestion)
+Completed: 2026-12-13 23:19:14
+==================================================
