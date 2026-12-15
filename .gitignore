@@ -42,3 +42,9 @@ Thumbs.db
 *.tmp
 *.swp
 *.bak.claude/
+
+# Scraper logs and debug files
+logs/
+*.log
+# AI assistant configuration
+.claude/

@@ -53,7 +53,7 @@ SECRET_KEY = os.environ.get(
     'django-insecure-y$sspo$6h+9=ibtn6h$rwqh)w_=jo@r36!vufxljhx7$d1ps=!')
 
 # SECURITY WARNING: don't run with debug turned on in production!
-DEBUG = _env_bool('DJANGO_DEBUG', True)
+DEBUG = False
 
 ALLOWED_HOSTS = ["*"]
 
@@ -176,7 +176,16 @@ USE_TZ = True
 # Static files (CSS, JavaScript, Images)
 # https://docs.djangoproject.com/en/6.1/howto/static-files/
 
-STATIC_URL = 'static/'
+# STATIC_URL = 'static/'
+MEDIA_URL = '/media/'
+
+MEDIA_ROOT = BASE_DIR / 'media'
+
+BASE_DIR = Path(__file__).resolve().parent.parent
+
+STATIC_URL = '/static/'
+
+STATIC_ROOT = BASE_DIR / 'staticfiles'
 
 
 # Django REST Framework
