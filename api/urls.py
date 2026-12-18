@@ -41,6 +41,10 @@ from .views import (
     LiveFlightsScraperView,
     LiveFlightDetailsScraperView,
 )
+from .airport_board_views import (
+    AirportArrivalSchedule,
+    AirportDepartureSchedule,
+)
 
 app_name = "api"
 
@@ -92,4 +96,17 @@ urlpatterns = [
 
     path("live-flights/",LiveFlightsScraperView.as_view(),name="live-flights"),
     path("live-flight-details/",LiveFlightDetailsScraperView.as_view(),name="live-flight-details"),
+
+
+    path(
+    "airport-arrival-schedule/",
+    AirportArrivalSchedule.as_view(),
+    name="airport-arrival-schedule",
+),
+
+    path(
+    "departure_schedule/",
+    AirportDepartureSchedule.as_view(),
+    name="airport-departure-schedule",
+),
 ]
